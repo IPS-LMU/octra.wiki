@@ -1,1 +1,1 @@
-Welcome to the octra wiki! To test page [test](https://github.com/IPS-LMU/octra/wiki/test/)
+Welcome to the OCTRA wiki! To test page [test](https://github.com/IPS-LMU/octra/wiki/test/)
