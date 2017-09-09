@@ -1,1 +1,5 @@
-Welcome to the OCTRA wiki! To test page [test](https://github.com/IPS-LMU/octra/wiki/test/)
+[[https://github.com/IPS-LMU/octra/wiki/Archive/OCTRAv1.2/img/OctraLogo_v1-2.jpg]]
+
+***
+
+Work in progress
