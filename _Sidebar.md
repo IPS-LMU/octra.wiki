@@ -5,4 +5,4 @@
 
 [home]: https://github.com/IPS-LMU/octra/wiki/
 [admindocs]: https://github.com/IPS-LMU/octra/wiki/Archive/OCTRAv1.2/Administrative/Administrative-Documentation
-[configoctra]: https://github.com/IPS-LMU/octra/wiki/Archive/OCTRAv1.2/Administrators/Configure-OCTRA
+[configoctra]: https://github.com/IPS-LMU/octra/wiki/Archive/OCTRAv1.2/Administrative/Configure-OCTRA
