@@ -15,5 +15,5 @@ OCTRA is an annotation tool for the transcription of audio files. It supports th
 * Localization
 
 ## Information for administrators and project leaders
-Administrators and project leaders can find more information in the section [Administrator's Manual](Administrator's-Manual.md).
+Administrators and project leaders can find more information in the section [Administrator's Manual](Administrator's-Manual).
 For project leaders especially the files projectconfig.json and guidelines.json are very important.
