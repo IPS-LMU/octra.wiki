@@ -1,4 +1,6 @@
 * [Overview](Home)
 * [Administrator's Manual](Administrator's-Manual)
   * [OCTRA app configuration (appconfig.json)](OCTRA-app-configuration)
+  * [Translation](Translation)
 * [Project leader's Manual](Projectleader's-Manual)
+  * [Project configuration](Project-configuration)

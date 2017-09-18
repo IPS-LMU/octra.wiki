@@ -38,27 +38,27 @@ Here is the default appxonfig_sample.json
 ### Description of the options:
 
 - **version**: The version shows which version of OCTRA is compatible with this configuration.
-
 - **audio_server.url**:
   Set the server url that offers the audiofiles and a database compatible with OCTRA. Notice: Currently only one online system can be used. We are working on supporting other systems.
-
 - **octra.database.name**:
   Set the name of the local database that is found in the user's browser. This attribute must be set.
- 
 - **octra.login.enabled**:
-  Set enabled to true if you want to enable the online mode otherwise false.
-  
+  Set enabled to true if you want to enable the online mode otherwise false.  
 - **octra.showdetails**:
   This option is set if you want to show the "Statistics" item in the navigation bar. When you click on this link a view of details pops out. This view shows you if events are logged correctly etc.
-
 - **octra.responsive.enabled**:
-  If this is set OCTRA adjust its view relative to the windows width. OCTRA can than be used by mobile Browsers.
-  
+  If this is set OCTRA adjust its view relative to the windows width. OCTRA can than be used by mobile Browsers. 
 - **octra.responsive.fixedwidth**:
   If responsive.enabled is false the view's width will be fixed to this value.
-  
 - **octra.allowed_browsers**:
-  You can define the names of browsers which can be used. Because OCTRA was tested in Chrome it's recommended to use Chrome. If there is no entry all browsers are allowed.
+  You can define the browsers which can be used. Because OCTRA was tested in Chrome it's recommended to use Chrome. If there is no entry all browsers are allowed.
+  If you want to limit the valid browsers you need to add Objects like this:
   
+      {
+         "name": "Chrome",
+         "version": ""
+      }
+  * name: The allowed user agent. Please have a look on all user agents available [here](https://udger.com/resources/ua-list)
+  * version: Regular Expression to validate if the version string is valid. In OCTRA v.1.2 this attribute is not used.
 - **octra.languages**:
   If you translated OCTRA to other languages, you can define these in this array. For each language there has to be one octra_<lang>.json in /assets/iln8/octra and one guidelines_.json
