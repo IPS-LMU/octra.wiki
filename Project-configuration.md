@@ -124,8 +124,8 @@ For each question in the feedback form you need to define a group. A group is a 
 
 - **name**: The HTML name of each item in this group.
 - **controls.type**: "radiobutton", "checkbox" or "textbox"
-- **controls.label**: text label for this item
-- **controls.value**: If the controls is checked this value is associated with the HTML name.
+- **controls.label**: Text label for this item
+- **controls.value**: If the controls are checked this value is associated with the HTML name.
 - **controls.custom**: Custom settings
 - **controls.required**: Set this to true if this field must be filled in by the user.
 
