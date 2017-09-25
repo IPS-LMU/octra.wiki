@@ -16,7 +16,7 @@ OCTRA is an annotation tool for the transcription of audio files. It supports th
 
 ## Information for administrators and project leaders
 Administrators and project leaders can find more information in the section [Administrator's Manual](Administrator's-Manual).
-For project leaders especially the files projectconfig.json and guidelines.json are very important.
+For project leaders especially the files projectconfig.json and guidelines.json are very important. Project leaders have their own section: [Project leader's Manual](Projectleader's-Manual).
 
 ## Contact
-Send us an email to [octra@phonetik.uni-muenchen.de](mailto:octra@phonetik.uni-muenchen.de)
+Send us an email to [octra@phonetik.uni-muenchen.de](mailto:octra@phonetik.uni-muenchen.de).

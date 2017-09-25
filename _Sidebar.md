@@ -4,3 +4,6 @@
   * [Translation](Translation)
 * [Project leader's Manual](Projectleader's-Manual)
   * [Project configuration](Project-configuration)
+  * [Transcription Guidelines](Guidelines)
+    * [Functions File](Functions-file)
+  * [Logging](Logging)

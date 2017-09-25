@@ -35,7 +35,7 @@ Here is the default appxonfig_sample.json
         }
     }
  
-### Description of the options:
+### Options:
 
 - **version**: The version shows which version of OCTRA is compatible with this configuration.
 - **audio_server.url**:

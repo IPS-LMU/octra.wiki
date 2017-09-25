@@ -40,7 +40,7 @@ In version 1.2 the projectconfig looks like this:
       "feedback_form": [...]
     }
     
-### Description of the options:
+### Options:
 
 - **version**: The version shows which version of OCTRA is compatible with this configuration.
 - **logging.forced**: Set this to true if the user may not turn off logging interactions.
@@ -48,7 +48,7 @@ In version 1.2 the projectconfig looks like this:
 - **navigation.interfaces**: Users can switch the editor used for transcription.
 - **navigation.help_url**: URL to a website with more helpful information about workflows or something related to the transcription project.
 - **octra.responsive.enabled**:
-  If this is set OCTRA adjust its view relative to the windows width. OCTRA can than be used by mobile Browsers.
+  If this is set OCTRA adjust its view relative to the windows width. OCTRA can then be used by devices with smaller display sizes.
 - **octra.responsive.fixedwidth**:
   If responsive.enabled is false the view's width will be fixed to this value.
 - **agreement.enabled**: If the users have to accept an agreement, set this to true.
@@ -120,7 +120,7 @@ For each question in the feedback form you need to define a group. A group is a 
         }
     }
     
-#### Description of the options:
+#### Options:
 
 - **name**: The HTML name of each item in this group.
 - **controls.type**: "radiobutton", "checkbox" or "textbox"
