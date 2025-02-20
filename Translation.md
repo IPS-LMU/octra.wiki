@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ### This Wiki is outdated and is going to be re-structured
+> In the future you will find here information for developers only. Information for project administrators can be found in the manual soon.
+
 OCTRA enables adding new translations for its GUI. If you want to add new translations this is easy in the way that you do not need programming skills.
 
 There are different translation files:

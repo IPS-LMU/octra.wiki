@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ### This Wiki is outdated and is going to be re-structured
+> In the future you will find here information for developers only. Information for project administrators can be found in the manual soon.
+
 OCTRA needs an url to a functions.js file. This functions.js is needed to enable validation. If you want to have your transcription guidelines validated you need to create a functions.js file. This file should be hosted on a web server and referenced in each guidelines.json.
 
 To create a new functions.js you can duplicate the functions.js in `./config/localmode/` and change as you need.

@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ### This Wiki is outdated and is going to be re-structured
+> In the future you will find here information for developers only. Information for project administrators can be found in the manual soon.
+
 To define project specific settings you can change the `projectconfig.json` file in `./config/localmode/projectconfig.json`
 
 In version 1.2 the projectconfig looks like this:

@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ### This Wiki is outdated and is going to be re-structured
+> In the future you will find here information for developers only. Information for project administrators can be found in the manual soon.
+
 ## Configuration files
 To make OCTRA configurable it uses different JSON files:
 

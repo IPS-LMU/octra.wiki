@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ### This Wiki is outdated and is going to be re-structured
+> In the future you will find here information for developers only. Information for project administrators can be found in the manual soon.
+
 You can change OCTRA's application preferences easily by changing its appconfig.json file. You can find this file in the `./config` folder. If you are using an older version of OCTRA please make sure to update your appconfig.json to the new structure (of the new appconfig_sample.json) after upgrading the other files. If you made a fresh install, you have to duplicate and rename the appconfig_sample.json to appconfig.json.
 
 For Developers: You can find a JSONSchema File [here](https://github.com/IPS-LMU/octra/tree/master/src/schemata).

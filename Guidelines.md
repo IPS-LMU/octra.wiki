@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ### This Wiki is outdated and is going to be re-structured
+> In the future you will find here information for developers only. Information for project administrators can be found in the manual soon.
+
 OCTRA enables to define transcription guidelines. The guideline files can be found in `./config/localmode/guidelines/`.
 For each language set in the projectconfig.json file you need to create one guidelines_[lang].json file.
 For example, if "languages" in projectconfig is set to ["de", "en"] you need to create one guidelines_de.json and
@@ -122,4 +126,3 @@ Example structure:
     - **shortcut**:
         - **mac**: Shortcut for MacOS systems.
         - **pc**: Shortcut for Windows or Linux systems.
-      

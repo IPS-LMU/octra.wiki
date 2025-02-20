@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> ### This Wiki is outdated and is going to be re-structured
+> In the future you will find here information for developers only. Information for project administrators can be found in the manual soon.
+
 If you want to analyze user interactions you need to enable logging in the projectconfig.json. After a user finished a
 transcription the user can export the protocol file with the "export" function.
 
